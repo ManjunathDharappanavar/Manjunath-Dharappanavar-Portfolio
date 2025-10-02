@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Samurai Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=Noto+Sans+JP:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#b82b2b",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#1A1A1A",
+                        "card-dark": "#333333",
+                        "text-light": "#F0F0F0",
+                        "accent": "#A89665"
+                    },
+                    fontFamily: {
+                        "display": ["Newsreader", "serif"],
+                        "sans": ["Noto Sans JP", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800"><g fill="%23333333" fill-opacity="0.1"><circle fill="%23333333" cx="400" cy="400" r="200"/><circle cx="400" cy="400" r="180"/><circle cx="400" cy="400" r="160"/><circle cx="400" cy="400" r="140"/><circle cx="400" cy="400" r="120"/><circle cx="400" cy="400" r="100"/><circle cx="400" cy="400" r="80"/><circle cx="400" cy="400" r="60"/><circle cx="400" cy="400" r="40"/><circle cx="400" cy="400" r="20"/></g></svg>');
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-sans text-text-light">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="w-full h-64 bg-center bg-cover" style="background-image: url('slanted-gradient.svg');">
+</div>
+<div class="flex p-4 @container -mt-16">
+<div class="flex w-full flex-col gap-4 items-center">
+<div class="flex gap-4 flex-col items-center">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full min-h-32 w-32 border-4 border-background-dark" data-alt="My image" style='background-image: url("Manjunath.jpg");'></div>
+<div class="flex flex-col items-center justify-center">
+<p class="text-text-light text-2xl font-display font-bold leading-tight tracking-[-0.015em] text-center">Manjunath Dharappanavar</p>
+<p class="text-gray-400 text-base font-sans font-normal leading-normal text-center">Aspiring Web Developer &amp; Passionate Learner of New Technologies</p>
+</div>
+</div>
+</div>
+</div>
+<div class="flex justify-center gap-3 p-3 flex-wrap pr-4 sticky top-0 z-10 bg-background-dark/80 backdrop-blur-sm">
+<div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-card-dark/50 hover:bg-card-dark px-4 cursor-pointer border-b-2 border-transparent hover:border-primary transition-all duration-300">
+<p class="text-text-light text-sm font-medium leading-normal"><a href="#creation">Creations</a></p>
+</div>
+<div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-card-dark/50 hover:bg-card-dark px-4 cursor-pointer border-b-2 border-primary">
+<p class="text-text-light text-sm font-medium leading-normal"><a href="#thePath">The Path</a></p>
+</div>
+<div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-card-dark/50 hover:bg-card-dark px-4 cursor-pointer border-b-2 border-transparent hover:border-primary transition-all duration-300">
+<p class="text-text-light text-sm font-medium leading-normal"><a href="#reachOut">Reach Out</a></p>
+</div>
+</div>
+<h2 class="text-text-light text-[22px] font-display font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5" id="creation">Creations</h2>
+<div class="p-4 @container">
+<div class="flex flex-col items-stretch justify-start rounded-lg @xl:flex-row @xl:items-start shadow-[0_0_4px_rgba(0,0,0,0.1)] bg-card-dark">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg" data-alt="Abstract image of a red and black wave pattern" style='background-image: url("project1.png");'></div>
+<div class="flex w-full min-w-72 grow flex-col items-stretch justify-center gap-2 py-4 @xl:px-4 px-4">
+<p class="text-text-light text-lg font-display font-bold leading-tight tracking-[-0.015em]">E-Commerce Website</p>
+<p class="text-gray-400 text-base font-sans font-normal leading-normal">FullStack E-commerce Project – Built a complete backend system for an online store using Node.js, Express.js, and MongoDB. Features include secure user authentication, admin product management, cart operations, and order processing with full CRUD APIs.</p>
+<a class="text-primary text-base font-sans font-semibold leading-normal hover:underline" href="https://github.com/ManjunathDharappanavar/FullStack-E-commerce-Project">View Project</a>
+</div>
+</div>
+</div>
+<div class="p-4 @container pt-0">
+<div class="flex flex-col items-stretch justify-start rounded-lg @xl:flex-row @xl:items-start shadow-[0_0_4px_rgba(0,0,0,0.1)] bg-card-dark">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg" data-alt="Abstract image of a golden swirl on a dark background" style='background-image: url("project2.png");'></div>
+<div class="flex w-full min-w-72 grow flex-col items-stretch justify-center gap-2 py-4 @xl:px-4 px-4">
+<p class="text-text-light text-lg font-display font-bold leading-tight tracking-[-0.015em]">Employee Management System</p>
+<p class="text-gray-400 text-base font-sans font-normal leading-normal">Employee Management System (Hackathon Project) – Built during TECHNOVA Hackathon at KLE RLS Belagavi, this system manages employee profiles, attendance, overtime, and automated payroll. Developed with Vue.js, Node.js, Express.js, and MySQL, it features secure authentication, real-time attendance tracking, and salary computation.</p>
+<a class="text-primary text-base font-sans font-semibold leading-normal hover:underline" href="https://github.com/ManjunathDharappanavar/employee-management-system">View Project</a>
+</div>
+</div>
+</div>
+<h2 class="text-text-light text-[22px] font-display font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5" id="thePath">The Path</h2>
+<div class="px-4 pb-4">
+<div class="rounded-lg bg-card-dark">
+<details class="group">
+<summary class="flex items-center justify-between p-4 cursor-pointer">
+<h3 class="text-lg font-display font-bold text-text-light">About Me</h3>
+<span class="material-symbols-outlined text-accent transition-transform duration-300 group-open:rotate-180">expand_more</span>
+</summary>
+<div class="p-4 pt-0">
+<p class="text-gray-400 font-sans">I’m a final-year Computer Applications student and an aspiring Full Stack Developer with a strong foundation in Python, C, JavaScript, MySQL, and modern web technologies. I’ve built projects like employee management and e-commerce systems, and I enjoy solving algorithmic challenges (Knapsack, TSP, etc.) as much as designing clean, responsive portfolios.
+
+Beyond coding, I’m deeply curious about AI, cybersecurity (recon & CTFs), and data analytics, and I’ve completed certifications like FreeCodeCamp’s Responsive Web Design and Deloitte’s Data Analytics program. I believe in continuous growth—whether it’s building technical depth, sharpening problem-solving skills, or learning from real-world challenges.
+
+My goal is simple: to build impactful tech solutions while constantly improving myself—as a developer, teammate, and individual.</p>
+</div>
+</details>
+</div>
+</div>
+<h2 class="text-text-light text-[22px] font-display font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5" id="reachOut">Reach Out</h2>
+<div class="px-4 pb-8">
+<form class="space-y-4" action="https://docs.google.com/forms/d/e/1FAIpQLSfangEmMlMwhB4gwU7KQC78d3MB1LPLLc2jxgy6rCaN0Y04sA/formResponse"
+ method="POST">
+<div>
+<label class="sr-only" for="name">Name</label>
+<input class="w-full bg-card-dark border-gray-600 text-text-light rounded-lg focus:ring-primary focus:border-primary" id="name" placeholder="Name" type="text" name="entry.880089830"/>
+</div>
+<div>
+<label class="sr-only" for="email">Email</label>
+<input class="w-full bg-card-dark border-gray-600 text-text-light rounded-lg focus:ring-primary focus:border-primary" id="email" placeholder="Email" type="email" name="entry.64513416"/>
+</div>
+<div>
+<label class="sr-only" for="message">Message</label>
+<textarea class="w-full bg-card-dark border-gray-600 text-text-light rounded-lg focus:ring-primary focus:border-primary" id="message" placeholder="Message" rows="4" name="entry.1549797028"></textarea>
+</div>
+<button class="w-full bg-primary text-white font-sans font-semibold py-2 px-4 rounded-lg hover:bg-primary/90 transition-colors flex items-center justify-center gap-2" type="submit">
+                    Send
+                    <span class="material-symbols-outlined text-base">send</span>
+</button>
+</form>
+<div class="flex justify-center gap-6 mt-6">
+<a class="text-accent hover:text-primary transition-colors" href="https://github.com/ManjunathDharappanavar/">
+<svg aria-hidden="true" class="w-6 h-6" fill="currentColor" viewbox="0 0 24 24"><path clip-rule="evenodd" d="M12 2C6.477 2 2 6.477 2 12c0 4.418 2.865 8.165 6.837 9.49.5.092.682-.217.682-.482 0-.237-.009-.868-.014-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.03-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.378.203 2.398.1 2.65.64.7 1.028 1.595 1.028 2.688 0 3.848-2.338 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.578.688.482A10.001 10.001 0 0022 12c0-5.523-4.477-10-10-10z" fill-rule="evenodd"></path></svg>
+</a>
+<a class="text-accent hover:text-primary transition-colors" href="https://www.linkedin.com/in/manjunath-dharappanavar-075a30278/">
+<svg aria-hidden="true" class="w-6 h-6" fill="currentColor" viewbox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.784-1.75-1.75s.784-1.75 1.75-1.75 1.75.784 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"></path></svg>
+</a>
+</div>
+</div>
+<button class="fixed bottom-4 right-4 bg-accent text-background-dark p-3 rounded-full shadow-lg hover:bg-accent/90 transition-colors z-20">
+<span class="material-symbols-outlined"><a href="#top">arrow_upward</a></span>
+</button>
+</div>
+</body></html>
